@@ -1,39 +1,58 @@
-# Blazor Rich Text Editor — Forum Post Editor
+# Blazor Rich Text Editor - Forum Post Editor
 
-Simple demo showing a forum-style page built with the Syncfusion Blazor Rich Text Editor.
+Simple demo showing a forum-style page built with the Syncfusion [Blazor Rich Text Editor](https://www.syncfusion.com/rich-text-editor-sdk/blazor-rich-text-editor) component.
 
-## Project Overview
+## Overview
 
 - Displays a question and a list of answers.
 - Provides a Rich Text Editor for composing replies with basic validation.
 - Lets users post replies which appear in the answer list (sample data only).
 
+## Features
+
+- **Forum-style content editor** - Demonstrates how to build a rich text editing experience for creating and managing forum posts.
+- **Rich text formatting** - Supports formatting options such as bold, italic, underline, lists, links, and text alignment for expressive content creation.
+- **Discussion content creation** - Enables users to compose detailed questions, answers, announcements, and discussion topics with rich formatting.
+- **Image and Media support** - Allows users to enhance forum posts with images and other embedded content.
+- **Structured content authoring** - Provides an organized editing interface for creating readable and engaging forum discussions.
+- **Real-time editing experience** - Offers an intuitive editor with immediate visual feedback while composing content.
+- **User-friendly toolbar** - Includes commonly used formatting tools to simplify content creation for forum participants.
+- **Responsive design** - Delivers a consistent post editing experience across desktop, tablet, and mobile devices.
+- **Syncfusion Rich Text Editor integration** - Showcases the use of the Syncfusion Blazor Rich Text Editor as a forum post authoring component.
+
 ## Prerequisites
 
-- .NET 8.0 SDK
-- Visual Studio 2022+ or VS Code
-- Syncfusion Blazor packages (a license may be required)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Quick setup
+## How to run the project
 
-Installation
+**Visual Studio 2026**:
 
-```bash
-git clone https://github.com/SyncfusionExamples/blazor-richtexteditor-forum-post-editor.git
-cd blazor-richtexteditor-forum-post-editor
-```
+* Checkout this project to a location in your disk.
+* Open the project (`ForumPostEditorSample.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-Restore NuGet packages
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the (`ForumPostEditorSample.csproj`) file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
 ```
 
-Run the application
+* Run the application:
 
 ```bash
 dotnet run
 ```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## How to use
 
@@ -55,4 +74,4 @@ This sample is provided for demonstration purposes. For issues, open an issue in
 - [Online examples](https://blazor.syncfusion.com/demos/rich-text-editor/overview?theme=fluent2)
 - [Documentation](https://blazor.syncfusion.com/documentation/rich-text-editor/getting-started-webapp)
 
->Looking for the full Blazor Rich Text Editor component overview, features, pricing, and documentation? Visit the [Blazor Rich Text Editor](https://www.syncfusion.com/blazor-components/blazor-rich-text-editor) page.
+>Looking for the full Blazor Rich Text Editor component overview, features, pricing, and documentation? Visit the [Blazor Rich Text Editor](https://www.syncfusion.com/rich-text-editor-sdk/blazor-rich-text-editor) page.
