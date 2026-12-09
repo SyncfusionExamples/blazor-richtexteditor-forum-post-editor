@@ -10,7 +10,7 @@ Simple demo showing a forum-style page built with the Syncfusion Blazor Rich Tex
 
 ## Prerequisites
 
-- .NET 8.0 SDK
+- .NET 10.0 SDK
 - Visual Studio 2022+ or VS Code
 - Syncfusion Blazor packages (a license may be required)
 
